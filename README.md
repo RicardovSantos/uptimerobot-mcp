@@ -10,6 +10,12 @@ Servidor [MCP](https://modelcontextprotocol.io) para o Claude (ou qualquer clien
 
 <p align="center"><img src="docs/images/fluxo-confirmacao.svg" alt="Da pergunta à ação no UptimeRobot" width="90%"></p>
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Eu precisava saber quando um site da empresa ou de um cliente sai do ar, sem conferir um por um. | Monitores criados em lote pela conversa, ligados aos contatos de alerta. Apagar exige prévia e confirmação. |
+
 ## Ferramentas
 
 | Ferramenta | O que faz |
